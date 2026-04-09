@@ -1,0 +1,427 @@
+subtasks:
+- scoringType: GroupMin
+  testcases:
+  - inputFile: 72.in.txt
+    outputFile: 72.out.txt
+  - inputFile: 61.in.txt
+    outputFile: 61.out.txt
+  - inputFile: 52.in.txt
+    outputFile: 52.out.txt
+  - inputFile: 74.in.txt
+    outputFile: 74.out.txt
+  - inputFile: 18.in.txt
+    outputFile: 18.out.txt
+  - inputFile: 59.in.txt
+    outputFile: 59.out.txt
+  - inputFile: 43.in.txt
+    outputFile: 43.out.txt
+  - inputFile: 42.in.txt
+    outputFile: 42.out.txt
+  - inputFile: 62.in.txt
+    outputFile: 62.out.txt
+  - inputFile: 07.in.txt
+    outputFile: 07.out.txt
+  - inputFile: 16.in.txt
+    outputFile: 16.out.txt
+  - inputFile: 41.in.txt
+    outputFile: 41.out.txt
+  - inputFile: 76.in.txt
+    outputFile: 76.out.txt
+  - inputFile: 47.in.txt
+    outputFile: 47.out.txt
+  - inputFile: 45.in.txt
+    outputFile: 45.out.txt
+  - inputFile: 23.in.txt
+    outputFile: 23.out.txt
+  - inputFile: 49.in.txt
+    outputFile: 49.out.txt
+  - inputFile: 05.in.txt
+    outputFile: 05.out.txt
+  - inputFile: 21.in.txt
+    outputFile: 21.out.txt
+  - inputFile: 19.in.txt
+    outputFile: 19.out.txt
+  - inputFile: 27.in.txt
+    outputFile: 27.out.txt
+  - inputFile: 73.in.txt
+    outputFile: 73.out.txt
+- scoringType: GroupMin
+  testcases:
+  - inputFile: 55.in.txt
+    outputFile: 55.out.txt
+  - inputFile: 40.in.txt
+    outputFile: 40.out.txt
+  - inputFile: 08.in.txt
+    outputFile: 08.out.txt
+  - inputFile: 10.in.txt
+    outputFile: 10.out.txt
+  - inputFile: 82.in.txt
+    outputFile: 82.out.txt
+  - inputFile: 64.in.txt
+    outputFile: 64.out.txt
+  - inputFile: 65.in.txt
+    outputFile: 65.out.txt
+  - inputFile: 44.in.txt
+    outputFile: 44.out.txt
+  - inputFile: 22.in.txt
+    outputFile: 22.out.txt
+  - inputFile: 53.in.txt
+    outputFile: 53.out.txt
+  - inputFile: 27.in.txt
+    outputFile: 27.out.txt
+- scoringType: GroupMin
+  testcases:
+  - inputFile: 61.in.txt
+    outputFile: 61.out.txt
+  - inputFile: 52.in.txt
+    outputFile: 52.out.txt
+  - inputFile: 18.in.txt
+    outputFile: 18.out.txt
+  - inputFile: 07.in.txt
+    outputFile: 07.out.txt
+  - inputFile: 45.in.txt
+    outputFile: 45.out.txt
+  - inputFile: 55.in.txt
+    outputFile: 55.out.txt
+  - inputFile: 40.in.txt
+    outputFile: 40.out.txt
+  - inputFile: 08.in.txt
+    outputFile: 08.out.txt
+  - inputFile: 10.in.txt
+    outputFile: 10.out.txt
+  - inputFile: 82.in.txt
+    outputFile: 82.out.txt
+  - inputFile: 64.in.txt
+    outputFile: 64.out.txt
+  - inputFile: 65.in.txt
+    outputFile: 65.out.txt
+  - inputFile: 44.in.txt
+    outputFile: 44.out.txt
+  - inputFile: 22.in.txt
+    outputFile: 22.out.txt
+  - inputFile: 53.in.txt
+    outputFile: 53.out.txt
+  - inputFile: 30.in.txt
+    outputFile: 30.out.txt
+  - inputFile: 70.in.txt
+    outputFile: 70.out.txt
+  - inputFile: 63.in.txt
+    outputFile: 63.out.txt
+  - inputFile: 35.in.txt
+    outputFile: 35.out.txt
+  - inputFile: 24.in.txt
+    outputFile: 24.out.txt
+  - inputFile: 02.in.txt
+    outputFile: 02.out.txt
+  - inputFile: 28.in.txt
+    outputFile: 28.out.txt
+  - inputFile: 01.in.txt
+    outputFile: 01.out.txt
+  - inputFile: 48.in.txt
+    outputFile: 48.out.txt
+  - inputFile: 31.in.txt
+    outputFile: 31.out.txt
+  - inputFile: 27.in.txt
+    outputFile: 27.out.txt
+- scoringType: GroupMin
+  testcases:
+  - inputFile: 74.in.txt
+    outputFile: 74.out.txt
+  - inputFile: 29.in.txt
+    outputFile: 29.out.txt
+  - inputFile: 78.in.txt
+    outputFile: 78.out.txt
+  - inputFile: 37.in.txt
+    outputFile: 37.out.txt
+  - inputFile: 36.in.txt
+    outputFile: 36.out.txt
+  - inputFile: 58.in.txt
+    outputFile: 58.out.txt
+  - inputFile: 66.in.txt
+    outputFile: 66.out.txt
+  - inputFile: 46.in.txt
+    outputFile: 46.out.txt
+  - inputFile: 60.in.txt
+    outputFile: 60.out.txt
+  - inputFile: 75.in.txt
+    outputFile: 75.out.txt
+  - inputFile: 54.in.txt
+    outputFile: 54.out.txt
+  - inputFile: 14.in.txt
+    outputFile: 14.out.txt
+  - inputFile: 09.in.txt
+    outputFile: 09.out.txt
+  - inputFile: 50.in.txt
+    outputFile: 50.out.txt
+  - inputFile: 27.in.txt
+    outputFile: 27.out.txt
+  - inputFile: 73.in.txt
+    outputFile: 73.out.txt
+- scoringType: GroupMin
+  testcases:
+  - inputFile: 72.in.txt
+    outputFile: 72.out.txt
+  - inputFile: 61.in.txt
+    outputFile: 61.out.txt
+  - inputFile: 52.in.txt
+    outputFile: 52.out.txt
+  - inputFile: 74.in.txt
+    outputFile: 74.out.txt
+  - inputFile: 18.in.txt
+    outputFile: 18.out.txt
+  - inputFile: 59.in.txt
+    outputFile: 59.out.txt
+  - inputFile: 43.in.txt
+    outputFile: 43.out.txt
+  - inputFile: 42.in.txt
+    outputFile: 42.out.txt
+  - inputFile: 62.in.txt
+    outputFile: 62.out.txt
+  - inputFile: 07.in.txt
+    outputFile: 07.out.txt
+  - inputFile: 16.in.txt
+    outputFile: 16.out.txt
+  - inputFile: 41.in.txt
+    outputFile: 41.out.txt
+  - inputFile: 76.in.txt
+    outputFile: 76.out.txt
+  - inputFile: 47.in.txt
+    outputFile: 47.out.txt
+  - inputFile: 45.in.txt
+    outputFile: 45.out.txt
+  - inputFile: 23.in.txt
+    outputFile: 23.out.txt
+  - inputFile: 49.in.txt
+    outputFile: 49.out.txt
+  - inputFile: 05.in.txt
+    outputFile: 05.out.txt
+  - inputFile: 21.in.txt
+    outputFile: 21.out.txt
+  - inputFile: 19.in.txt
+    outputFile: 19.out.txt
+  - inputFile: 29.in.txt
+    outputFile: 29.out.txt
+  - inputFile: 78.in.txt
+    outputFile: 78.out.txt
+  - inputFile: 37.in.txt
+    outputFile: 37.out.txt
+  - inputFile: 36.in.txt
+    outputFile: 36.out.txt
+  - inputFile: 58.in.txt
+    outputFile: 58.out.txt
+  - inputFile: 66.in.txt
+    outputFile: 66.out.txt
+  - inputFile: 46.in.txt
+    outputFile: 46.out.txt
+  - inputFile: 60.in.txt
+    outputFile: 60.out.txt
+  - inputFile: 75.in.txt
+    outputFile: 75.out.txt
+  - inputFile: 54.in.txt
+    outputFile: 54.out.txt
+  - inputFile: 14.in.txt
+    outputFile: 14.out.txt
+  - inputFile: 09.in.txt
+    outputFile: 09.out.txt
+  - inputFile: 50.in.txt
+    outputFile: 50.out.txt
+  - inputFile: 80.in.txt
+    outputFile: 80.out.txt
+  - inputFile: 68.in.txt
+    outputFile: 68.out.txt
+  - inputFile: 20.in.txt
+    outputFile: 20.out.txt
+  - inputFile: 12.in.txt
+    outputFile: 12.out.txt
+  - inputFile: 57.in.txt
+    outputFile: 57.out.txt
+  - inputFile: 03.in.txt
+    outputFile: 03.out.txt
+  - inputFile: 06.in.txt
+    outputFile: 06.out.txt
+  - inputFile: 77.in.txt
+    outputFile: 77.out.txt
+  - inputFile: 27.in.txt
+    outputFile: 27.out.txt
+  - inputFile: 71.in.txt
+    outputFile: 71.out.txt
+  - inputFile: 32.in.txt
+    outputFile: 32.out.txt
+  - inputFile: 34.in.txt
+    outputFile: 34.out.txt
+  - inputFile: 04.in.txt
+    outputFile: 04.out.txt
+  - inputFile: 15.in.txt
+    outputFile: 15.out.txt
+  - inputFile: 25.in.txt
+    outputFile: 25.out.txt
+  - inputFile: 73.in.txt
+    outputFile: 73.out.txt
+- scoringType: GroupMin
+  testcases:
+  - inputFile: 72.in.txt
+    outputFile: 72.out.txt
+  - inputFile: 61.in.txt
+    outputFile: 61.out.txt
+  - inputFile: 52.in.txt
+    outputFile: 52.out.txt
+  - inputFile: 74.in.txt
+    outputFile: 74.out.txt
+  - inputFile: 18.in.txt
+    outputFile: 18.out.txt
+  - inputFile: 59.in.txt
+    outputFile: 59.out.txt
+  - inputFile: 43.in.txt
+    outputFile: 43.out.txt
+  - inputFile: 42.in.txt
+    outputFile: 42.out.txt
+  - inputFile: 62.in.txt
+    outputFile: 62.out.txt
+  - inputFile: 07.in.txt
+    outputFile: 07.out.txt
+  - inputFile: 16.in.txt
+    outputFile: 16.out.txt
+  - inputFile: 41.in.txt
+    outputFile: 41.out.txt
+  - inputFile: 76.in.txt
+    outputFile: 76.out.txt
+  - inputFile: 47.in.txt
+    outputFile: 47.out.txt
+  - inputFile: 45.in.txt
+    outputFile: 45.out.txt
+  - inputFile: 23.in.txt
+    outputFile: 23.out.txt
+  - inputFile: 49.in.txt
+    outputFile: 49.out.txt
+  - inputFile: 05.in.txt
+    outputFile: 05.out.txt
+  - inputFile: 21.in.txt
+    outputFile: 21.out.txt
+  - inputFile: 19.in.txt
+    outputFile: 19.out.txt
+  - inputFile: 55.in.txt
+    outputFile: 55.out.txt
+  - inputFile: 40.in.txt
+    outputFile: 40.out.txt
+  - inputFile: 08.in.txt
+    outputFile: 08.out.txt
+  - inputFile: 10.in.txt
+    outputFile: 10.out.txt
+  - inputFile: 82.in.txt
+    outputFile: 82.out.txt
+  - inputFile: 64.in.txt
+    outputFile: 64.out.txt
+  - inputFile: 65.in.txt
+    outputFile: 65.out.txt
+  - inputFile: 44.in.txt
+    outputFile: 44.out.txt
+  - inputFile: 22.in.txt
+    outputFile: 22.out.txt
+  - inputFile: 53.in.txt
+    outputFile: 53.out.txt
+  - inputFile: 30.in.txt
+    outputFile: 30.out.txt
+  - inputFile: 70.in.txt
+    outputFile: 70.out.txt
+  - inputFile: 63.in.txt
+    outputFile: 63.out.txt
+  - inputFile: 35.in.txt
+    outputFile: 35.out.txt
+  - inputFile: 24.in.txt
+    outputFile: 24.out.txt
+  - inputFile: 02.in.txt
+    outputFile: 02.out.txt
+  - inputFile: 28.in.txt
+    outputFile: 28.out.txt
+  - inputFile: 01.in.txt
+    outputFile: 01.out.txt
+  - inputFile: 48.in.txt
+    outputFile: 48.out.txt
+  - inputFile: 31.in.txt
+    outputFile: 31.out.txt
+  - inputFile: 29.in.txt
+    outputFile: 29.out.txt
+  - inputFile: 78.in.txt
+    outputFile: 78.out.txt
+  - inputFile: 37.in.txt
+    outputFile: 37.out.txt
+  - inputFile: 36.in.txt
+    outputFile: 36.out.txt
+  - inputFile: 58.in.txt
+    outputFile: 58.out.txt
+  - inputFile: 66.in.txt
+    outputFile: 66.out.txt
+  - inputFile: 46.in.txt
+    outputFile: 46.out.txt
+  - inputFile: 60.in.txt
+    outputFile: 60.out.txt
+  - inputFile: 75.in.txt
+    outputFile: 75.out.txt
+  - inputFile: 54.in.txt
+    outputFile: 54.out.txt
+  - inputFile: 14.in.txt
+    outputFile: 14.out.txt
+  - inputFile: 09.in.txt
+    outputFile: 09.out.txt
+  - inputFile: 50.in.txt
+    outputFile: 50.out.txt
+  - inputFile: 80.in.txt
+    outputFile: 80.out.txt
+  - inputFile: 68.in.txt
+    outputFile: 68.out.txt
+  - inputFile: 20.in.txt
+    outputFile: 20.out.txt
+  - inputFile: 12.in.txt
+    outputFile: 12.out.txt
+  - inputFile: 57.in.txt
+    outputFile: 57.out.txt
+  - inputFile: 03.in.txt
+    outputFile: 03.out.txt
+  - inputFile: 06.in.txt
+    outputFile: 06.out.txt
+  - inputFile: 77.in.txt
+    outputFile: 77.out.txt
+  - inputFile: 27.in.txt
+    outputFile: 27.out.txt
+  - inputFile: 71.in.txt
+    outputFile: 71.out.txt
+  - inputFile: 32.in.txt
+    outputFile: 32.out.txt
+  - inputFile: 34.in.txt
+    outputFile: 34.out.txt
+  - inputFile: 04.in.txt
+    outputFile: 04.out.txt
+  - inputFile: 15.in.txt
+    outputFile: 15.out.txt
+  - inputFile: 25.in.txt
+    outputFile: 25.out.txt
+  - inputFile: 38.in.txt
+    outputFile: 38.out.txt
+  - inputFile: 67.in.txt
+    outputFile: 67.out.txt
+  - inputFile: 56.in.txt
+    outputFile: 56.out.txt
+  - inputFile: 39.in.txt
+    outputFile: 39.out.txt
+  - inputFile: 33.in.txt
+    outputFile: 33.out.txt
+  - inputFile: 17.in.txt
+    outputFile: 17.out.txt
+  - inputFile: 26.in.txt
+    outputFile: 26.out.txt
+  - inputFile: 69.in.txt
+    outputFile: 69.out.txt
+  - inputFile: 51.in.txt
+    outputFile: 51.out.txt
+  - inputFile: 79.in.txt
+    outputFile: 79.out.txt
+  - inputFile: 83.in.txt
+    outputFile: 83.out.txt
+  - inputFile: 13.in.txt
+    outputFile: 13.out.txt
+  - inputFile: 73.in.txt
+    outputFile: 73.out.txt
+  - inputFile: 81.in.txt
+    outputFile: 81.out.txt
+  - inputFile: 11.in.txt
+    outputFile: 11.out.txt

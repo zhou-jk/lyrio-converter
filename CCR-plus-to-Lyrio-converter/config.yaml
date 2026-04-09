@@ -1,0 +1,278 @@
+timeLimit: 1000
+memoryLimit: 128
+runSamples: true
+checker:
+  type: lines
+  caseSensitive: false
+subtasks:
+  - scoringType: GroupMin
+    points: 100
+    testcases:
+      - inputFile: integer1.in
+        outputFile: integer1.out
+      - inputFile: integer2.in
+        outputFile: integer2.out
+      - inputFile: integer3.in
+        outputFile: integer3.out
+      - inputFile: integer4.in
+        outputFile: integer4.out
+      - inputFile: integer5.in
+        outputFile: integer5.out
+      - inputFile: integer6.in
+        outputFile: integer6.out
+      - inputFile: integer7.in
+        outputFile: integer7.out
+      - inputFile: integer8.in
+        outputFile: integer8.out
+      - inputFile: integer9.in
+        outputFile: integer9.out
+      - inputFile: integer10.in
+        outputFile: integer10.out
+      - inputFile: integer11.in
+        outputFile: integer11.out
+      - inputFile: integer12.in
+        outputFile: integer12.out
+      - inputFile: integer13.in
+        outputFile: integer13.out
+      - inputFile: integer14.in
+        outputFile: integer14.out
+      - inputFile: integer15.in
+        outputFile: integer15.out
+      - inputFile: integer16.in
+        outputFile: integer16.out
+      - inputFile: integer17.in
+        outputFile: integer17.out
+      - inputFile: integer18.in
+        outputFile: integer18.out
+      - inputFile: integer19.in
+        outputFile: integer19.out
+      - inputFile: integer20.in
+        outputFile: integer20.out
+      - inputFile: integer21.in
+        outputFile: integer21.out
+      - inputFile: integer22.in
+        outputFile: integer22.out
+      - inputFile: integer23.in
+        outputFile: integer23.out
+      - inputFile: integer24.in
+        outputFile: integer24.out
+      - inputFile: integer25.in
+        outputFile: integer25.out
+      - inputFile: integer26.in
+        outputFile: integer26.out
+      - inputFile: integer27.in
+        outputFile: integer27.out
+      - inputFile: integer28.in
+        outputFile: integer28.out
+      - inputFile: integer29.in
+        outputFile: integer29.out
+      - inputFile: integer30.in
+        outputFile: integer30.out
+      - inputFile: integer31.in
+        outputFile: integer31.out
+      - inputFile: integer32.in
+        outputFile: integer32.out
+      - inputFile: integer33.in
+        outputFile: integer33.out
+      - inputFile: integer34.in
+        outputFile: integer34.out
+      - inputFile: integer35.in
+        outputFile: integer35.out
+      - inputFile: integer36.in
+        outputFile: integer36.out
+      - inputFile: integer37.in
+        outputFile: integer37.out
+      - inputFile: integer38.in
+        outputFile: integer38.out
+      - inputFile: integer39.in
+        outputFile: integer39.out
+      - inputFile: integer40.in
+        outputFile: integer40.out
+      - inputFile: integer41.in
+        outputFile: integer41.out
+      - inputFile: integer42.in
+        outputFile: integer42.out
+      - inputFile: integer43.in
+        outputFile: integer43.out
+      - inputFile: integer44.in
+        outputFile: integer44.out
+      - inputFile: integer45.in
+        outputFile: integer45.out
+      - inputFile: integer46.in
+        outputFile: integer46.out
+      - inputFile: integer47.in
+        outputFile: integer47.out
+      - inputFile: integer48.in
+        outputFile: integer48.out
+      - inputFile: integer49.in
+        outputFile: integer49.out
+      - inputFile: integer50.in
+        outputFile: integer50.out
+      - inputFile: integer51.in
+        outputFile: integer51.out
+      - inputFile: integer52.in
+        outputFile: integer52.out
+      - inputFile: integer53.in
+        outputFile: integer53.out
+      - inputFile: integer54.in
+        outputFile: integer54.out
+      - inputFile: integer55.in
+        outputFile: integer55.out
+      - inputFile: integer56.in
+        outputFile: integer56.out
+      - inputFile: integer57.in
+        outputFile: integer57.out
+      - inputFile: integer58.in
+        outputFile: integer58.out
+      - inputFile: integer59.in
+        outputFile: integer59.out
+      - inputFile: integer60.in
+        outputFile: integer60.out
+      - inputFile: integer61.in
+        outputFile: integer61.out
+      - inputFile: integer62.in
+        outputFile: integer62.out
+      - inputFile: integer63.in
+        outputFile: integer63.out
+      - inputFile: integer64.in
+        outputFile: integer64.out
+      - inputFile: integer65.in
+        outputFile: integer65.out
+      - inputFile: integer66.in
+        outputFile: integer66.out
+      - inputFile: integer67.in
+        outputFile: integer67.out
+      - inputFile: integer68.in
+        outputFile: integer68.out
+      - inputFile: integer69.in
+        outputFile: integer69.out
+      - inputFile: integer70.in
+        outputFile: integer70.out
+      - inputFile: integer71.in
+        outputFile: integer71.out
+      - inputFile: integer72.in
+        outputFile: integer72.out
+      - inputFile: integer73.in
+        outputFile: integer73.out
+      - inputFile: integer74.in
+        outputFile: integer74.out
+      - inputFile: integer75.in
+        outputFile: integer75.out
+      - inputFile: integer76.in
+        outputFile: integer76.out
+      - inputFile: integer77.in
+        outputFile: integer77.out
+      - inputFile: integer78.in
+        outputFile: integer78.out
+      - inputFile: integer79.in
+        outputFile: integer79.out
+      - inputFile: integer80.in
+        outputFile: integer80.out
+      - inputFile: integer81.in
+        outputFile: integer81.out
+      - inputFile: integer82.in
+        outputFile: integer82.out
+      - inputFile: integer83.in
+        outputFile: integer83.out
+      - inputFile: integer84.in
+        outputFile: integer84.out
+      - inputFile: integer85.in
+        outputFile: integer85.out
+      - inputFile: integer86.in
+        outputFile: integer86.out
+      - inputFile: integer87.in
+        outputFile: integer87.out
+      - inputFile: integer88.in
+        outputFile: integer88.out
+      - inputFile: integer89.in
+        outputFile: integer89.out
+      - inputFile: integer90.in
+        outputFile: integer90.out
+      - inputFile: integer91.in
+        outputFile: integer91.out
+      - inputFile: integer92.in
+        outputFile: integer92.out
+      - inputFile: integer93.in
+        outputFile: integer93.out
+      - inputFile: integer94.in
+        outputFile: integer94.out
+      - inputFile: integer95.in
+        outputFile: integer95.out
+      - inputFile: integer96.in
+        outputFile: integer96.out
+      - inputFile: integer97.in
+        outputFile: integer97.out
+      - inputFile: integer98.in
+        outputFile: integer98.out
+      - inputFile: integer99.in
+        outputFile: integer99.out
+      - inputFile: integer100.in
+        outputFile: integer100.out
+      - inputFile: integer101.in
+        outputFile: integer101.out
+      - inputFile: integer102.in
+        outputFile: integer102.out
+      - inputFile: integer103.in
+        outputFile: integer103.out
+      - inputFile: integer104.in
+        outputFile: integer104.out
+      - inputFile: integer105.in
+        outputFile: integer105.out
+      - inputFile: integer106.in
+        outputFile: integer106.out
+      - inputFile: integer107.in
+        outputFile: integer107.out
+      - inputFile: integer108.in
+        outputFile: integer108.out
+      - inputFile: integer109.in
+        outputFile: integer109.out
+      - inputFile: integer110.in
+        outputFile: integer110.out
+      - inputFile: integer111.in
+        outputFile: integer111.out
+      - inputFile: integer112.in
+        outputFile: integer112.out
+      - inputFile: integer113.in
+        outputFile: integer113.out
+      - inputFile: integer114.in
+        outputFile: integer114.out
+      - inputFile: integer115.in
+        outputFile: integer115.out
+      - inputFile: integer116.in
+        outputFile: integer116.out
+      - inputFile: integer117.in
+        outputFile: integer117.out
+      - inputFile: integer118.in
+        outputFile: integer118.out
+      - inputFile: integer119.in
+        outputFile: integer119.out
+      - inputFile: integer120.in
+        outputFile: integer120.out
+      - inputFile: integer121.in
+        outputFile: integer121.out
+      - inputFile: integer122.in
+        outputFile: integer122.out
+      - inputFile: integer123.in
+        outputFile: integer123.out
+      - inputFile: integer124.in
+        outputFile: integer124.out
+      - inputFile: integer125.in
+        outputFile: integer125.out
+      - inputFile: integer126.in
+        outputFile: integer126.out
+      - inputFile: integer127.in
+        outputFile: integer127.out
+      - inputFile: integer128.in
+        outputFile: integer128.out
+      - inputFile: integer129.in
+        outputFile: integer129.out
+      - inputFile: integer130.in
+        outputFile: integer130.out
+      - inputFile: integer131.in
+        outputFile: integer131.out
+      - inputFile: integer132.in
+        outputFile: integer132.out
+      - inputFile: integer133.in
+        outputFile: integer133.out
+      - inputFile: integer134.in
+        outputFile: integer134.out

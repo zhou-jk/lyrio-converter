@@ -1,0 +1,130 @@
+<?xml version = "1.0" encoding="UTF-8"?>
+<problem
+	version = "1.0"
+	id = "ru.olymp.regional.2018.day1.better"
+>
+	<judging>
+		<script type = "%icpc">
+			<testset
+				input-name = "*"
+				output-name = "*"
+				input-href = "tests/##"
+				answer-href = "tests/##.a"
+				time-limit = "1.0s"
+				memory-limit = "536870912"
+				test-count = "33"
+			>
+			</testset>
+			<verifier type = "%testlib">
+				<binary executable-id = "x86.exe.win32" file = "check.exe" />
+			</verifier>
+		</script>
+		<script type = "%ioi">
+			<testset
+				name = "preliminary"
+				input-name = "*"
+				output-name = "*"
+				input-href = "tests/##"
+				answer-href = "tests/##.a"
+				time-limit = "1.0s"
+				memory-limit = "536870912"
+			>
+				<test comment = "manual" />
+			</testset>
+			<testset
+				name = "main"
+				input-name = "*"
+				output-name = "*"
+				input-href = "tests/##"
+				answer-href = "tests/##.a"
+				time-limit = "1.0s"
+				memory-limit = "536870912"
+			>
+				<test-group
+					comment = "0. Sample tests"
+					scoring = "sum"
+					feedback = "statistics"
+					group-bonus = "0"
+					require-groups = ""
+				>
+					<test comment = "manual" />
+				</test-group>
+				<test-group
+					comment = "1"
+					scoring = "sum"
+					feedback = "outcome"
+					group-bonus = "13"
+					require-groups = ""
+				>
+					<test comment = "generated cmd: 'gen_group1 5'" />
+					<test comment = "generated cmd: 'gen_group1 10'" />
+					<test comment = "generated cmd: 'gen_group1 25'" />
+					<test comment = "generated cmd: 'gen_group1 50'" />
+					<test comment = "generated cmd: 'gen_group1 100'" />
+				</test-group>
+				<test-group
+					comment = "2"
+					scoring = "sum"
+					feedback = "outcome"
+					group-bonus = "14"
+					require-groups = ""
+				>
+					<test comment = "generated cmd: 'gen_group2 5'" />
+					<test comment = "generated cmd: 'gen_group2 10'" />
+					<test comment = "generated cmd: 'gen_group2 25'" />
+					<test comment = "generated cmd: 'gen_group2 50'" />
+					<test comment = "generated cmd: 'gen_group2 100'" />
+				</test-group>
+				<test-group
+					comment = "3"
+					scoring = "sum"
+					feedback = "outcome"
+					group-bonus = "15"
+					require-groups = "2 3 "
+				>
+					<test comment = "manual" />
+					<test comment = "generated cmd: 'gen_zero_ans 100 a'" />
+					<test comment = "generated cmd: 'gen_zero_ans 100 b'" />
+					<test comment = "generated cmd: 'gen_rand 100 a'" />
+					<test comment = "generated cmd: 'gen_rand 100 b'" />
+					<test comment = "generated cmd: 'gen_rand 100 c'" />
+					<test comment = "generated cmd: 'gen_max 100'" />
+					<test comment = "generated cmd: 'gen_max_ans 100'" />
+				</test-group>
+				<test-group
+					comment = "4"
+					scoring = "sum"
+					feedback = "outcome"
+					group-bonus = "28"
+					require-groups = "2 3 4 "
+				>
+					<test comment = "generated cmd: 'gen_zero_ans 1000000 a'" />
+					<test comment = "generated cmd: 'gen_zero_ans 1000000 b'" />
+					<test comment = "generated cmd: 'gen_rand 1000000 a'" />
+					<test comment = "generated cmd: 'gen_rand 1000000 b'" />
+					<test comment = "generated cmd: 'gen_rand 1000000 c'" />
+					<test comment = "generated cmd: 'gen_max 1000000'" />
+					<test comment = "generated cmd: 'gen_max_ans 1000000'" />
+				</test-group>
+				<test-group
+					comment = "5"
+					scoring = "sum"
+					feedback = "outcome"
+					group-bonus = "30"
+					require-groups = "2 3 4 5 "
+				>
+					<test comment = "generated cmd: 'gen_zero_ans 1000000000000000 a'" />
+					<test comment = "generated cmd: 'gen_zero_ans 1000000000000000 b'" />
+					<test comment = "generated cmd: 'gen_rand 1000000000000000 a'" />
+					<test comment = "generated cmd: 'gen_rand 1000000000000000 b'" />
+					<test comment = "generated cmd: 'gen_rand 1000000000000000 c'" />
+					<test comment = "generated cmd: 'gen_max 1000000000000000'" />
+					<test comment = "generated cmd: 'gen_max_ans 1000000000000000'" />
+				</test-group>
+			</testset>
+			<verifier type = "%testlib">
+				<binary executable-id = "x86.exe.win32" file = "check.exe" />
+			</verifier>
+		</script>
+	</judging>
+</problem>

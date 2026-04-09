@@ -1,0 +1,287 @@
+timeLimit: 1000
+memoryLimit: 1024
+runSamples: true
+checker:
+  type: lines
+  caseSensitive: false
+subtasks:
+  - scoringType: GroupMin
+    points: 29
+    testcases:
+      - inputFile: 001-n2-1.in
+        outputFile: 001-n2-1.ans
+      - inputFile: 002-n2-2.in
+        outputFile: 002-n2-2.ans
+      - inputFile: 003-n2-3.in
+        outputFile: 003-n2-3.ans
+      - inputFile: 004-n2-4.in
+        outputFile: 004-n2-4.ans
+      - inputFile: 005-n2-5.in
+        outputFile: 005-n2-5.ans
+      - inputFile: 006-n2-6.in
+        outputFile: 006-n2-6.ans
+      - inputFile: 007-n2-7.in
+        outputFile: 007-n2-7.ans
+      - inputFile: 008-n2-8.in
+        outputFile: 008-n2-8.ans
+      - inputFile: 009-onlyovertake-n2-1.in
+        outputFile: 009-onlyovertake-n2-1.ans
+      - inputFile: 010-onlyovertake-n2-2.in
+        outputFile: 010-onlyovertake-n2-2.ans
+      - inputFile: 011-onlyovertake-n2-3.in
+        outputFile: 011-onlyovertake-n2-3.ans
+      - inputFile: 012-n2-nolaps-1.in
+        outputFile: 012-n2-nolaps-1.ans
+      - inputFile: 013-n2-nolaps-2.in
+        outputFile: 013-n2-nolaps-2.ans
+      - inputFile: 014-n2-ordered-1.in
+        outputFile: 014-n2-ordered-1.ans
+      - inputFile: 015-n2-ordered-2.in
+        outputFile: 015-n2-ordered-2.ans
+      - inputFile: 016-n2-stupid.in
+        outputFile: 016-n2-stupid.ans
+      - inputFile: 017-n2-manylaps-medium.in
+        outputFile: 017-n2-manylaps-medium.ans
+      - inputFile: 018-n2-manylaps-large.in
+        outputFile: 018-n2-manylaps-large.ans
+      - inputFile: 2.in
+        outputFile: 2.ans
+      - inputFile: 3.in
+        outputFile: 3.ans
+  - scoringType: GroupMin
+    points: 34
+    testcases:
+      - inputFile: 009-onlyovertake-n2-1.in
+        outputFile: 009-onlyovertake-n2-1.ans
+      - inputFile: 010-onlyovertake-n2-2.in
+        outputFile: 010-onlyovertake-n2-2.ans
+      - inputFile: 011-onlyovertake-n2-3.in
+        outputFile: 011-onlyovertake-n2-3.ans
+      - inputFile: 019-onlyovertake-ordered-1.in
+        outputFile: 019-onlyovertake-ordered-1.ans
+      - inputFile: 020-onlyovertake-ordered-2.in
+        outputFile: 020-onlyovertake-ordered-2.ans
+      - inputFile: 021-onlyovertake-1.in
+        outputFile: 021-onlyovertake-1.ans
+      - inputFile: 022-onlyovertake-2.in
+        outputFile: 022-onlyovertake-2.ans
+      - inputFile: 023-onlyovertake-3.in
+        outputFile: 023-onlyovertake-3.ans
+      - inputFile: 024-onlyovertake-4.in
+        outputFile: 024-onlyovertake-4.ans
+      - inputFile: 025-onlyovertake-5.in
+        outputFile: 025-onlyovertake-5.ans
+      - inputFile: 026-onlyovertake-6.in
+        outputFile: 026-onlyovertake-6.ans
+      - inputFile: 027-onlyovertake-7.in
+        outputFile: 027-onlyovertake-7.ans
+      - inputFile: 028-onlyovertake-8.in
+        outputFile: 028-onlyovertake-8.ans
+      - inputFile: 029-onlyovertake-9.in
+        outputFile: 029-onlyovertake-9.ans
+      - inputFile: 030-onlyovertake-10.in
+        outputFile: 030-onlyovertake-10.ans
+      - inputFile: 031-onlyovertake-11.in
+        outputFile: 031-onlyovertake-11.ans
+      - inputFile: 032-onlyovertake-12.in
+        outputFile: 032-onlyovertake-12.ans
+      - inputFile: 033-onlyovertake-biased-medium.in
+        outputFile: 033-onlyovertake-biased-medium.ans
+      - inputFile: 034-onlyovertake-biased-large.in
+        outputFile: 034-onlyovertake-biased-large.ans
+      - inputFile: 035-onlyovertake-manylaps-medium.in
+        outputFile: 035-onlyovertake-manylaps-medium.ans
+      - inputFile: 036-onlyovertake-manylaps-large.in
+        outputFile: 036-onlyovertake-manylaps-large.ans
+      - inputFile: 2.in
+        outputFile: 2.ans
+      - inputFile: 4.in
+        outputFile: 4.ans
+      - inputFile: 5.in
+        outputFile: 5.ans
+  - scoringType: GroupMin
+    points: 22
+    testcases:
+      - inputFile: 001-n2-1.in
+        outputFile: 001-n2-1.ans
+      - inputFile: 002-n2-2.in
+        outputFile: 002-n2-2.ans
+      - inputFile: 003-n2-3.in
+        outputFile: 003-n2-3.ans
+      - inputFile: 008-n2-8.in
+        outputFile: 008-n2-8.ans
+      - inputFile: 009-onlyovertake-n2-1.in
+        outputFile: 009-onlyovertake-n2-1.ans
+      - inputFile: 011-onlyovertake-n2-3.in
+        outputFile: 011-onlyovertake-n2-3.ans
+      - inputFile: 013-n2-nolaps-2.in
+        outputFile: 013-n2-nolaps-2.ans
+      - inputFile: 015-n2-ordered-2.in
+        outputFile: 015-n2-ordered-2.ans
+      - inputFile: 017-n2-manylaps-medium.in
+        outputFile: 017-n2-manylaps-medium.ans
+      - inputFile: 019-onlyovertake-ordered-1.in
+        outputFile: 019-onlyovertake-ordered-1.ans
+      - inputFile: 032-onlyovertake-12.in
+        outputFile: 032-onlyovertake-12.ans
+      - inputFile: 033-onlyovertake-biased-medium.in
+        outputFile: 033-onlyovertake-biased-medium.ans
+      - inputFile: 035-onlyovertake-manylaps-medium.in
+        outputFile: 035-onlyovertake-manylaps-medium.ans
+      - inputFile: 037-medium-1.in
+        outputFile: 037-medium-1.ans
+      - inputFile: 038-medium-2.in
+        outputFile: 038-medium-2.ans
+      - inputFile: 039-medium-nolaps.in
+        outputFile: 039-medium-nolaps.ans
+      - inputFile: 040-medium-ordered.in
+        outputFile: 040-medium-ordered.ans
+      - inputFile: 041-medium-biased.in
+        outputFile: 041-medium-biased.ans
+      - inputFile: 042-medium-stupid.in
+        outputFile: 042-medium-stupid.ans
+      - inputFile: 043-medium-manylaps.in
+        outputFile: 043-medium-manylaps.ans
+      - inputFile: 1.in
+        outputFile: 1.ans
+      - inputFile: 2.in
+        outputFile: 2.ans
+      - inputFile: 3.in
+        outputFile: 3.ans
+      - inputFile: 5.in
+        outputFile: 5.ans
+  - scoringType: GroupMin
+    points: 15
+    testcases:
+      - inputFile: 001-n2-1.in
+        outputFile: 001-n2-1.ans
+      - inputFile: 002-n2-2.in
+        outputFile: 002-n2-2.ans
+      - inputFile: 003-n2-3.in
+        outputFile: 003-n2-3.ans
+      - inputFile: 004-n2-4.in
+        outputFile: 004-n2-4.ans
+      - inputFile: 005-n2-5.in
+        outputFile: 005-n2-5.ans
+      - inputFile: 006-n2-6.in
+        outputFile: 006-n2-6.ans
+      - inputFile: 007-n2-7.in
+        outputFile: 007-n2-7.ans
+      - inputFile: 008-n2-8.in
+        outputFile: 008-n2-8.ans
+      - inputFile: 009-onlyovertake-n2-1.in
+        outputFile: 009-onlyovertake-n2-1.ans
+      - inputFile: 010-onlyovertake-n2-2.in
+        outputFile: 010-onlyovertake-n2-2.ans
+      - inputFile: 011-onlyovertake-n2-3.in
+        outputFile: 011-onlyovertake-n2-3.ans
+      - inputFile: 012-n2-nolaps-1.in
+        outputFile: 012-n2-nolaps-1.ans
+      - inputFile: 013-n2-nolaps-2.in
+        outputFile: 013-n2-nolaps-2.ans
+      - inputFile: 014-n2-ordered-1.in
+        outputFile: 014-n2-ordered-1.ans
+      - inputFile: 015-n2-ordered-2.in
+        outputFile: 015-n2-ordered-2.ans
+      - inputFile: 016-n2-stupid.in
+        outputFile: 016-n2-stupid.ans
+      - inputFile: 017-n2-manylaps-medium.in
+        outputFile: 017-n2-manylaps-medium.ans
+      - inputFile: 018-n2-manylaps-large.in
+        outputFile: 018-n2-manylaps-large.ans
+      - inputFile: 019-onlyovertake-ordered-1.in
+        outputFile: 019-onlyovertake-ordered-1.ans
+      - inputFile: 020-onlyovertake-ordered-2.in
+        outputFile: 020-onlyovertake-ordered-2.ans
+      - inputFile: 021-onlyovertake-1.in
+        outputFile: 021-onlyovertake-1.ans
+      - inputFile: 022-onlyovertake-2.in
+        outputFile: 022-onlyovertake-2.ans
+      - inputFile: 023-onlyovertake-3.in
+        outputFile: 023-onlyovertake-3.ans
+      - inputFile: 024-onlyovertake-4.in
+        outputFile: 024-onlyovertake-4.ans
+      - inputFile: 025-onlyovertake-5.in
+        outputFile: 025-onlyovertake-5.ans
+      - inputFile: 026-onlyovertake-6.in
+        outputFile: 026-onlyovertake-6.ans
+      - inputFile: 027-onlyovertake-7.in
+        outputFile: 027-onlyovertake-7.ans
+      - inputFile: 028-onlyovertake-8.in
+        outputFile: 028-onlyovertake-8.ans
+      - inputFile: 029-onlyovertake-9.in
+        outputFile: 029-onlyovertake-9.ans
+      - inputFile: 030-onlyovertake-10.in
+        outputFile: 030-onlyovertake-10.ans
+      - inputFile: 031-onlyovertake-11.in
+        outputFile: 031-onlyovertake-11.ans
+      - inputFile: 032-onlyovertake-12.in
+        outputFile: 032-onlyovertake-12.ans
+      - inputFile: 033-onlyovertake-biased-medium.in
+        outputFile: 033-onlyovertake-biased-medium.ans
+      - inputFile: 034-onlyovertake-biased-large.in
+        outputFile: 034-onlyovertake-biased-large.ans
+      - inputFile: 035-onlyovertake-manylaps-medium.in
+        outputFile: 035-onlyovertake-manylaps-medium.ans
+      - inputFile: 036-onlyovertake-manylaps-large.in
+        outputFile: 036-onlyovertake-manylaps-large.ans
+      - inputFile: 037-medium-1.in
+        outputFile: 037-medium-1.ans
+      - inputFile: 038-medium-2.in
+        outputFile: 038-medium-2.ans
+      - inputFile: 039-medium-nolaps.in
+        outputFile: 039-medium-nolaps.ans
+      - inputFile: 040-medium-ordered.in
+        outputFile: 040-medium-ordered.ans
+      - inputFile: 041-medium-biased.in
+        outputFile: 041-medium-biased.ans
+      - inputFile: 042-medium-stupid.in
+        outputFile: 042-medium-stupid.ans
+      - inputFile: 043-medium-manylaps.in
+        outputFile: 043-medium-manylaps.ans
+      - inputFile: 044-large-nolaps-1.in
+        outputFile: 044-large-nolaps-1.ans
+      - inputFile: 045-large-nolaps-2.in
+        outputFile: 045-large-nolaps-2.ans
+      - inputFile: 046-large-ordered-1.in
+        outputFile: 046-large-ordered-1.ans
+      - inputFile: 047-large-ordered-2.in
+        outputFile: 047-large-ordered-2.ans
+      - inputFile: 048-large-manylaps.in
+        outputFile: 048-large-manylaps.ans
+      - inputFile: 049-large-1.in
+        outputFile: 049-large-1.ans
+      - inputFile: 050-large-2.in
+        outputFile: 050-large-2.ans
+      - inputFile: 051-large-3.in
+        outputFile: 051-large-3.ans
+      - inputFile: 052-large-4.in
+        outputFile: 052-large-4.ans
+      - inputFile: 053-large-5.in
+        outputFile: 053-large-5.ans
+      - inputFile: 054-large-6.in
+        outputFile: 054-large-6.ans
+      - inputFile: 055-large-7.in
+        outputFile: 055-large-7.ans
+      - inputFile: 056-large-8.in
+        outputFile: 056-large-8.ans
+      - inputFile: 057-large-9.in
+        outputFile: 057-large-9.ans
+      - inputFile: 058-large-10.in
+        outputFile: 058-large-10.ans
+      - inputFile: 059-large-11.in
+        outputFile: 059-large-11.ans
+      - inputFile: 060-large-biased.in
+        outputFile: 060-large-biased.ans
+      - inputFile: 061-large-stupid.in
+        outputFile: 061-large-stupid.ans
+      - inputFile: 1.in
+        outputFile: 1.ans
+      - inputFile: 2.in
+        outputFile: 2.ans
+      - inputFile: 3.in
+        outputFile: 3.ans
+      - inputFile: 4.in
+        outputFile: 4.ans
+      - inputFile: 5.in
+        outputFile: 5.ans

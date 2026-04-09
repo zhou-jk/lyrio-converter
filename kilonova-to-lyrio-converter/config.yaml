@@ -1,0 +1,184 @@
+timeLimit: 2000
+memoryLimit: 256
+runSamples: true
+checker:
+  type: lines
+  caseSensitive: false
+subtasks:
+  - scoringType: GroupMin
+    points: 9
+    testcases:
+      - inputFile: 0-octagon.in
+        outputFile: 0-octagon.ok
+      - inputFile: 5-octagon.in
+        outputFile: 5-octagon.ok
+      - inputFile: 6-octagon.in
+        outputFile: 6-octagon.ok
+      - inputFile: 7-octagon.in
+        outputFile: 7-octagon.ok
+      - inputFile: 8-octagon.in
+        outputFile: 8-octagon.ok
+      - inputFile: 9-octagon.in
+        outputFile: 9-octagon.ok
+  - scoringType: GroupMin
+    points: 17
+    testcases:
+      - inputFile: 0-octagon.in
+        outputFile: 0-octagon.ok
+      - inputFile: 1-octagon.in
+        outputFile: 1-octagon.ok
+      - inputFile: 2-octagon.in
+        outputFile: 2-octagon.ok
+      - inputFile: 3-octagon.in
+        outputFile: 3-octagon.ok
+      - inputFile: 4-octagon.in
+        outputFile: 4-octagon.ok
+      - inputFile: 10-octagon.in
+        outputFile: 10-octagon.ok
+      - inputFile: 11-octagon.in
+        outputFile: 11-octagon.ok
+      - inputFile: 12-octagon.in
+        outputFile: 12-octagon.ok
+      - inputFile: 13-octagon.in
+        outputFile: 13-octagon.ok
+      - inputFile: 14-octagon.in
+        outputFile: 14-octagon.ok
+  - scoringType: GroupMin
+    points: 29
+    testcases:
+      - inputFile: 0-octagon.in
+        outputFile: 0-octagon.ok
+      - inputFile: 1-octagon.in
+        outputFile: 1-octagon.ok
+      - inputFile: 2-octagon.in
+        outputFile: 2-octagon.ok
+      - inputFile: 3-octagon.in
+        outputFile: 3-octagon.ok
+      - inputFile: 4-octagon.in
+        outputFile: 4-octagon.ok
+      - inputFile: 10-octagon.in
+        outputFile: 10-octagon.ok
+      - inputFile: 11-octagon.in
+        outputFile: 11-octagon.ok
+      - inputFile: 12-octagon.in
+        outputFile: 12-octagon.ok
+      - inputFile: 13-octagon.in
+        outputFile: 13-octagon.ok
+      - inputFile: 14-octagon.in
+        outputFile: 14-octagon.ok
+      - inputFile: 15-octagon.in
+        outputFile: 15-octagon.ok
+      - inputFile: 16-octagon.in
+        outputFile: 16-octagon.ok
+      - inputFile: 17-octagon.in
+        outputFile: 17-octagon.ok
+      - inputFile: 18-octagon.in
+        outputFile: 18-octagon.ok
+      - inputFile: 19-octagon.in
+        outputFile: 19-octagon.ok
+  - scoringType: GroupMin
+    points: 29
+    testcases:
+      - inputFile: 0-octagon.in
+        outputFile: 0-octagon.ok
+      - inputFile: 1-octagon.in
+        outputFile: 1-octagon.ok
+      - inputFile: 2-octagon.in
+        outputFile: 2-octagon.ok
+      - inputFile: 3-octagon.in
+        outputFile: 3-octagon.ok
+      - inputFile: 4-octagon.in
+        outputFile: 4-octagon.ok
+      - inputFile: 10-octagon.in
+        outputFile: 10-octagon.ok
+      - inputFile: 11-octagon.in
+        outputFile: 11-octagon.ok
+      - inputFile: 12-octagon.in
+        outputFile: 12-octagon.ok
+      - inputFile: 13-octagon.in
+        outputFile: 13-octagon.ok
+      - inputFile: 14-octagon.in
+        outputFile: 14-octagon.ok
+      - inputFile: 15-octagon.in
+        outputFile: 15-octagon.ok
+      - inputFile: 16-octagon.in
+        outputFile: 16-octagon.ok
+      - inputFile: 17-octagon.in
+        outputFile: 17-octagon.ok
+      - inputFile: 18-octagon.in
+        outputFile: 18-octagon.ok
+      - inputFile: 19-octagon.in
+        outputFile: 19-octagon.ok
+      - inputFile: 20-octagon.in
+        outputFile: 20-octagon.ok
+      - inputFile: 21-octagon.in
+        outputFile: 21-octagon.ok
+      - inputFile: 22-octagon.in
+        outputFile: 22-octagon.ok
+      - inputFile: 23-octagon.in
+        outputFile: 23-octagon.ok
+      - inputFile: 24-octagon.in
+        outputFile: 24-octagon.ok
+  - scoringType: GroupMin
+    points: 16
+    testcases:
+      - inputFile: 0-octagon.in
+        outputFile: 0-octagon.ok
+      - inputFile: 1-octagon.in
+        outputFile: 1-octagon.ok
+      - inputFile: 2-octagon.in
+        outputFile: 2-octagon.ok
+      - inputFile: 3-octagon.in
+        outputFile: 3-octagon.ok
+      - inputFile: 4-octagon.in
+        outputFile: 4-octagon.ok
+      - inputFile: 5-octagon.in
+        outputFile: 5-octagon.ok
+      - inputFile: 6-octagon.in
+        outputFile: 6-octagon.ok
+      - inputFile: 7-octagon.in
+        outputFile: 7-octagon.ok
+      - inputFile: 8-octagon.in
+        outputFile: 8-octagon.ok
+      - inputFile: 9-octagon.in
+        outputFile: 9-octagon.ok
+      - inputFile: 10-octagon.in
+        outputFile: 10-octagon.ok
+      - inputFile: 11-octagon.in
+        outputFile: 11-octagon.ok
+      - inputFile: 12-octagon.in
+        outputFile: 12-octagon.ok
+      - inputFile: 13-octagon.in
+        outputFile: 13-octagon.ok
+      - inputFile: 14-octagon.in
+        outputFile: 14-octagon.ok
+      - inputFile: 15-octagon.in
+        outputFile: 15-octagon.ok
+      - inputFile: 16-octagon.in
+        outputFile: 16-octagon.ok
+      - inputFile: 17-octagon.in
+        outputFile: 17-octagon.ok
+      - inputFile: 18-octagon.in
+        outputFile: 18-octagon.ok
+      - inputFile: 19-octagon.in
+        outputFile: 19-octagon.ok
+      - inputFile: 20-octagon.in
+        outputFile: 20-octagon.ok
+      - inputFile: 21-octagon.in
+        outputFile: 21-octagon.ok
+      - inputFile: 22-octagon.in
+        outputFile: 22-octagon.ok
+      - inputFile: 23-octagon.in
+        outputFile: 23-octagon.ok
+      - inputFile: 24-octagon.in
+        outputFile: 24-octagon.ok
+      - inputFile: 25-octagon.in
+        outputFile: 25-octagon.ok
+      - inputFile: 26-octagon.in
+        outputFile: 26-octagon.ok
+      - inputFile: 27-octagon.in
+        outputFile: 27-octagon.ok
+      - inputFile: 28-octagon.in
+        outputFile: 28-octagon.ok
+      - inputFile: 29-octagon.in
+        outputFile: 29-octagon.ok

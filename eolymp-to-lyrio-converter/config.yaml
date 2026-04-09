@@ -1,0 +1,61 @@
+timeLimit: 0
+memoryLimit: 256
+checker:
+  type: custom
+  interface: testlib
+  language: cpp
+  compileAndRunOptions:
+    compiler: g++
+    std: gnu++20
+    O: '2'
+    m: '64'
+  filename: checker.cpp
+subtasks:
+- scoringType: GroupMin
+  points: 0
+  testcases:
+  - inputFile: 0-1.in
+    outputFile: 0-1.out
+- scoringType: GroupMin
+  points: 100
+  testcases:
+  - inputFile: 1-2.in
+    outputFile: 1-2.out
+  - inputFile: 1-3.in
+    outputFile: 1-3.out
+  - inputFile: 1-4.in
+    outputFile: 1-4.out
+  - inputFile: 1-5.in
+    outputFile: 1-5.out
+  - inputFile: 1-6.in
+    outputFile: 1-6.out
+  - inputFile: 1-7.in
+    outputFile: 1-7.out
+  - inputFile: 1-8.in
+    outputFile: 1-8.out
+  - inputFile: 1-9.in
+    outputFile: 1-9.out
+  - inputFile: 1-10.in
+    outputFile: 1-10.out
+  - inputFile: 1-11.in
+    outputFile: 1-11.out
+  - inputFile: 1-12.in
+    outputFile: 1-12.out
+  - inputFile: 1-13.in
+    outputFile: 1-13.out
+  - inputFile: 1-14.in
+    outputFile: 1-14.out
+  - inputFile: 1-15.in
+    outputFile: 1-15.out
+  - inputFile: 1-16.in
+    outputFile: 1-16.out
+  - inputFile: 1-17.in
+    outputFile: 1-17.out
+  - inputFile: 1-18.in
+    outputFile: 1-18.out
+  - inputFile: 1-19.in
+    outputFile: 1-19.out
+  - inputFile: 1-20.in
+    outputFile: 1-20.out
+  - inputFile: 1-21.in
+    outputFile: 1-21.out

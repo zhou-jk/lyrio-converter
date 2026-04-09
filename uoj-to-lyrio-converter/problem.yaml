@@ -1,0 +1,56 @@
+timeLimit: 1000
+memoryLimit: 1024
+checker:
+  type: lines
+  caseSensitive: false
+subtasks:
+- scoringType: GroupMin
+  points: 10
+  testcases:
+  - inputFile: '1.in'
+    outputFile: 1.ans
+- scoringType: GroupMin
+  points: 10
+  testcases:
+  - inputFile: '2.in'
+    outputFile: 2.ans
+- scoringType: GroupMin
+  points: 10
+  testcases:
+  - inputFile: '3.in'
+    outputFile: 3.ans
+- scoringType: GroupMin
+  points: 10
+  testcases:
+  - inputFile: '4.in'
+    outputFile: 4.ans
+- scoringType: GroupMin
+  points: 10
+  testcases:
+  - inputFile: '5.in'
+    outputFile: 5.ans
+- scoringType: GroupMin
+  points: 10
+  testcases:
+  - inputFile: '6.in'
+    outputFile: 6.ans
+- scoringType: GroupMin
+  points: 10
+  testcases:
+  - inputFile: '7.in'
+    outputFile: 7.ans
+- scoringType: GroupMin
+  points: 10
+  testcases:
+  - inputFile: '8.in'
+    outputFile: 8.ans
+- scoringType: GroupMin
+  points: 10
+  testcases:
+  - inputFile: '9.in'
+    outputFile: 9.ans
+- scoringType: GroupMin
+  points: 10
+  testcases:
+  - inputFile: '10.in'
+    outputFile: 10.ans

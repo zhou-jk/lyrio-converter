@@ -1,0 +1,259 @@
+timeLimit: 2000
+memoryLimit: 512
+checker:
+  type: lines
+  caseSensitive: false
+subtasks:
+  - scoringType: GroupMin
+    points: 0
+    testcases:
+      - inputFile: "01"
+        outputFile: "01.a"
+  - scoringType: GroupMin
+    points: 5
+    testcases:
+      - inputFile: "02"
+        outputFile: "02.a"
+      - inputFile: "03"
+        outputFile: "03.a"
+      - inputFile: "04"
+        outputFile: "04.a"
+      - inputFile: "05"
+        outputFile: "05.a"
+      - inputFile: "06"
+        outputFile: "06.a"
+      - inputFile: "07"
+        outputFile: "07.a"
+  - scoringType: GroupMin
+    points: 5
+    dependencies:
+      - 1
+    testcases:
+      - inputFile: "08"
+        outputFile: "08.a"
+      - inputFile: "09"
+        outputFile: "09.a"
+      - inputFile: "10"
+        outputFile: "10.a"
+      - inputFile: "11"
+        outputFile: "11.a"
+      - inputFile: "12"
+        outputFile: "12.a"
+  - scoringType: GroupMin
+    points: 5
+    dependencies:
+      - 1
+      - 2
+    testcases:
+      - inputFile: "13"
+        outputFile: "13.a"
+      - inputFile: "14"
+        outputFile: "14.a"
+      - inputFile: "15"
+        outputFile: "15.a"
+      - inputFile: "16"
+        outputFile: "16.a"
+      - inputFile: "17"
+        outputFile: "17.a"
+  - scoringType: GroupMin
+    points: 5
+    dependencies:
+      - 1
+      - 2
+      - 3
+    testcases:
+      - inputFile: "18"
+        outputFile: "18.a"
+      - inputFile: "19"
+        outputFile: "19.a"
+      - inputFile: "20"
+        outputFile: "20.a"
+      - inputFile: "21"
+        outputFile: "21.a"
+      - inputFile: "22"
+        outputFile: "22.a"
+  - scoringType: GroupMin
+    points: 5
+    dependencies:
+      - 1
+      - 2
+      - 3
+      - 4
+    testcases:
+      - inputFile: "23"
+        outputFile: "23.a"
+      - inputFile: "24"
+        outputFile: "24.a"
+      - inputFile: "25"
+        outputFile: "25.a"
+      - inputFile: "26"
+        outputFile: "26.a"
+      - inputFile: "27"
+        outputFile: "27.a"
+  - scoringType: GroupMin
+    points: 10
+    dependencies:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+    testcases:
+      - inputFile: "28"
+        outputFile: "28.a"
+      - inputFile: "29"
+        outputFile: "29.a"
+      - inputFile: "30"
+        outputFile: "30.a"
+      - inputFile: "31"
+        outputFile: "31.a"
+      - inputFile: "32"
+        outputFile: "32.a"
+  - scoringType: GroupMin
+    points: 5
+    testcases:
+      - inputFile: "33"
+        outputFile: "33.a"
+  - scoringType: GroupMin
+    points: 10
+    testcases:
+      - inputFile: "34"
+        outputFile: "34.a"
+  - scoringType: GroupMin
+    points: 5
+    testcases:
+      - inputFile: "35"
+        outputFile: "35.a"
+      - inputFile: "36"
+        outputFile: "36.a"
+      - inputFile: "37"
+        outputFile: "37.a"
+      - inputFile: "38"
+        outputFile: "38.a"
+      - inputFile: "39"
+        outputFile: "39.a"
+      - inputFile: "40"
+        outputFile: "40.a"
+      - inputFile: "41"
+        outputFile: "41.a"
+      - inputFile: "42"
+        outputFile: "42.a"
+      - inputFile: "43"
+        outputFile: "43.a"
+  - scoringType: GroupMin
+    points: 10
+    dependencies:
+      - 9
+    testcases:
+      - inputFile: "44"
+        outputFile: "44.a"
+      - inputFile: "45"
+        outputFile: "45.a"
+      - inputFile: "46"
+        outputFile: "46.a"
+      - inputFile: "47"
+        outputFile: "47.a"
+      - inputFile: "48"
+        outputFile: "48.a"
+      - inputFile: "49"
+        outputFile: "49.a"
+      - inputFile: "50"
+        outputFile: "50.a"
+      - inputFile: "51"
+        outputFile: "51.a"
+      - inputFile: "52"
+        outputFile: "52.a"
+  - scoringType: GroupMin
+    points: 35
+    dependencies:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+    testcases:
+      - inputFile: "53"
+        outputFile: "53.a"
+      - inputFile: "54"
+        outputFile: "54.a"
+      - inputFile: "55"
+        outputFile: "55.a"
+      - inputFile: "56"
+        outputFile: "56.a"
+      - inputFile: "57"
+        outputFile: "57.a"
+      - inputFile: "58"
+        outputFile: "58.a"
+      - inputFile: "59"
+        outputFile: "59.a"
+      - inputFile: "60"
+        outputFile: "60.a"
+      - inputFile: "61"
+        outputFile: "61.a"
+      - inputFile: "62"
+        outputFile: "62.a"
+      - inputFile: "63"
+        outputFile: "63.a"
+      - inputFile: "64"
+        outputFile: "64.a"
+      - inputFile: "65"
+        outputFile: "65.a"
+      - inputFile: "66"
+        outputFile: "66.a"
+      - inputFile: "67"
+        outputFile: "67.a"
+      - inputFile: "68"
+        outputFile: "68.a"
+      - inputFile: "69"
+        outputFile: "69.a"
+      - inputFile: "70"
+        outputFile: "70.a"
+      - inputFile: "71"
+        outputFile: "71.a"
+      - inputFile: "72"
+        outputFile: "72.a"
+      - inputFile: "73"
+        outputFile: "73.a"
+      - inputFile: "74"
+        outputFile: "74.a"
+      - inputFile: "75"
+        outputFile: "75.a"
+      - inputFile: "76"
+        outputFile: "76.a"
+      - inputFile: "77"
+        outputFile: "77.a"
+      - inputFile: "78"
+        outputFile: "78.a"
+      - inputFile: "79"
+        outputFile: "79.a"
+      - inputFile: "80"
+        outputFile: "80.a"
+      - inputFile: "81"
+        outputFile: "81.a"
+      - inputFile: "82"
+        outputFile: "82.a"
+      - inputFile: "83"
+        outputFile: "83.a"
+      - inputFile: "84"
+        outputFile: "84.a"
+      - inputFile: "85"
+        outputFile: "85.a"
+      - inputFile: "86"
+        outputFile: "86.a"
+      - inputFile: "87"
+        outputFile: "87.a"
+      - inputFile: "88"
+        outputFile: "88.a"
+      - inputFile: "89"
+        outputFile: "89.a"
+      - inputFile: "90"
+        outputFile: "90.a"
+      - inputFile: "91"
+        outputFile: "91.a"
+      - inputFile: "92"
+        outputFile: "92.a"

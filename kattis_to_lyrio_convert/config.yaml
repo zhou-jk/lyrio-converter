@@ -1,0 +1,265 @@
+subtasks:
+  - scoringType: GroupMin
+    testcases:
+      - inputFile: 001-star-1.in
+        outputFile: 001-star-1.ans
+      - inputFile: 002-star-2.in
+        outputFile: 002-star-2.ans
+      - inputFile: 003-star-3.in
+        outputFile: 003-star-3.ans
+      - inputFile: 004-star-4.in
+        outputFile: 004-star-4.ans
+  - scoringType: GroupMin
+    testcases:
+      - inputFile: 005-line-1.in
+        outputFile: 005-line-1.ans
+      - inputFile: 006-line-2.in
+        outputFile: 006-line-2.ans
+      - inputFile: 007-line-3.in
+        outputFile: 007-line-3.ans
+      - inputFile: 008-line-4.in
+        outputFile: 008-line-4.ans
+      - inputFile: 009-line-5.in
+        outputFile: 009-line-5.ans
+      - inputFile: 010-line-6.in
+        outputFile: 010-line-6.ans
+      - inputFile: 011-line-7.in
+        outputFile: 011-line-7.ans
+      - inputFile: 012-line-8.in
+        outputFile: 012-line-8.ans
+      - inputFile: 013-line-alt.in
+        outputFile: 013-line-alt.ans
+  - scoringType: GroupMin
+    testcases:
+      - inputFile: 001-star-1.in
+        outputFile: 001-star-1.ans
+      - inputFile: 002-star-2.in
+        outputFile: 002-star-2.ans
+      - inputFile: 003-star-3.in
+        outputFile: 003-star-3.ans
+      - inputFile: 004-star-4.in
+        outputFile: 004-star-4.ans
+      - inputFile: 014-linestar-lineplus1.in
+        outputFile: 014-linestar-lineplus1.ans
+      - inputFile: 015-linestar-998-2.in
+        outputFile: 015-linestar-998-2.ans
+      - inputFile: 016-linestar-3.in
+        outputFile: 016-linestar-3.ans
+      - inputFile: 017-linestar-4.in
+        outputFile: 017-linestar-4.ans
+      - inputFile: 018-linestar-5.in
+        outputFile: 018-linestar-5.ans
+      - inputFile: 019-linestar-20.in
+        outputFile: 019-linestar-20.ans
+      - inputFile: 020-linestar-30.in
+        outputFile: 020-linestar-30.ans
+      - inputFile: 021-linestar-40.in
+        outputFile: 021-linestar-40.ans
+      - inputFile: 022-linestar-100.in
+        outputFile: 022-linestar-100.ans
+      - inputFile: 023-linestar-300.in
+        outputFile: 023-linestar-300.ans
+      - inputFile: 024-linestar-500.in
+        outputFile: 024-linestar-500.ans
+      - inputFile: 025-linestar-900.in
+        outputFile: 025-linestar-900.ans
+      - inputFile: 026-linestar-997.in
+        outputFile: 026-linestar-997.ans
+      - inputFile: 027-linestar-998.in
+        outputFile: 027-linestar-998.ans
+      - inputFile: 028-linestar-exp.in
+        outputFile: 028-linestar-exp.ans
+      - inputFile: 029-broom-balanced.in
+        outputFile: 029-broom-balanced.ans
+      - inputFile: 030-broom-long.in
+        outputFile: 030-broom-long.ans
+      - inputFile: 031-broom-short.in
+        outputFile: 031-broom-short.ans
+      - inputFile: 032-broom-short-alt-odd.in
+        outputFile: 032-broom-short-alt-odd.ans
+      - inputFile: 033-broom-short-alt-even.in
+        outputFile: 033-broom-short-alt-even.ans
+      - inputFile: 034-broom-long-2.in
+        outputFile: 034-broom-long-2.ans
+      - inputFile: 035-broom-long-3.in
+        outputFile: 035-broom-long-3.ans
+      - inputFile: 036-linestar-lineplus1-2.in
+        outputFile: 036-linestar-lineplus1-2.ans
+      - inputFile: 037-linestar-lineplus1-3.in
+        outputFile: 037-linestar-lineplus1-3.ans
+      - inputFile: 038-linestar-lineplus1-4.in
+        outputFile: 038-linestar-lineplus1-4.ans
+      - inputFile: 039-linestar-lineplus1-5.in
+        outputFile: 039-linestar-lineplus1-5.ans
+      - inputFile: 040-linestar-lineplus1-6.in
+        outputFile: 040-linestar-lineplus1-6.ans
+      - inputFile: 041-linestar-lineplus1-7.in
+        outputFile: 041-linestar-lineplus1-7.ans
+      - inputFile: 042-linestar-lineplus1-8.in
+        outputFile: 042-linestar-lineplus1-8.ans
+      - inputFile: 043-linestar-3-2.in
+        outputFile: 043-linestar-3-2.ans
+      - inputFile: 044-linestar-3-3.in
+        outputFile: 044-linestar-3-3.ans
+      - inputFile: 045-linestar-3-4.in
+        outputFile: 045-linestar-3-4.ans
+  - scoringType: GroupMin
+    testcases:
+      - inputFile: 001-star-1.in
+        outputFile: 001-star-1.ans
+      - inputFile: 002-star-2.in
+        outputFile: 002-star-2.ans
+      - inputFile: 003-star-3.in
+        outputFile: 003-star-3.ans
+      - inputFile: 004-star-4.in
+        outputFile: 004-star-4.ans
+      - inputFile: 015-linestar-998-2.in
+        outputFile: 015-linestar-998-2.ans
+      - inputFile: 025-linestar-900.in
+        outputFile: 025-linestar-900.ans
+      - inputFile: 026-linestar-997.in
+        outputFile: 026-linestar-997.ans
+      - inputFile: 027-linestar-998.in
+        outputFile: 027-linestar-998.ans
+      - inputFile: 032-broom-short-alt-odd.in
+        outputFile: 032-broom-short-alt-odd.ans
+      - inputFile: 033-broom-short-alt-even.in
+        outputFile: 033-broom-short-alt-even.ans
+      - inputFile: 046-shallow.in
+        outputFile: 046-shallow.ans
+      - inputFile: 047-shallower.in
+        outputFile: 047-shallower.ans
+      - inputFile: 048-random-maxdep1.in
+        outputFile: 048-random-maxdep1.ans
+      - inputFile: 049-random-maxdep2.in
+        outputFile: 049-random-maxdep2.ans
+      - inputFile: 050-deep-maxdep.in
+        outputFile: 050-deep-maxdep.ans
+      - inputFile: 051-doublestar.in
+        outputFile: 051-doublestar.ans
+  - scoringType: GroupMin
+    testcases:
+      - inputFile: 001-star-1.in
+        outputFile: 001-star-1.ans
+      - inputFile: 002-star-2.in
+        outputFile: 002-star-2.ans
+      - inputFile: 003-star-3.in
+        outputFile: 003-star-3.ans
+      - inputFile: 004-star-4.in
+        outputFile: 004-star-4.ans
+      - inputFile: 005-line-1.in
+        outputFile: 005-line-1.ans
+      - inputFile: 006-line-2.in
+        outputFile: 006-line-2.ans
+      - inputFile: 007-line-3.in
+        outputFile: 007-line-3.ans
+      - inputFile: 008-line-4.in
+        outputFile: 008-line-4.ans
+      - inputFile: 009-line-5.in
+        outputFile: 009-line-5.ans
+      - inputFile: 010-line-6.in
+        outputFile: 010-line-6.ans
+      - inputFile: 011-line-7.in
+        outputFile: 011-line-7.ans
+      - inputFile: 012-line-8.in
+        outputFile: 012-line-8.ans
+      - inputFile: 013-line-alt.in
+        outputFile: 013-line-alt.ans
+      - inputFile: 014-linestar-lineplus1.in
+        outputFile: 014-linestar-lineplus1.ans
+      - inputFile: 015-linestar-998-2.in
+        outputFile: 015-linestar-998-2.ans
+      - inputFile: 016-linestar-3.in
+        outputFile: 016-linestar-3.ans
+      - inputFile: 017-linestar-4.in
+        outputFile: 017-linestar-4.ans
+      - inputFile: 018-linestar-5.in
+        outputFile: 018-linestar-5.ans
+      - inputFile: 019-linestar-20.in
+        outputFile: 019-linestar-20.ans
+      - inputFile: 020-linestar-30.in
+        outputFile: 020-linestar-30.ans
+      - inputFile: 021-linestar-40.in
+        outputFile: 021-linestar-40.ans
+      - inputFile: 022-linestar-100.in
+        outputFile: 022-linestar-100.ans
+      - inputFile: 023-linestar-300.in
+        outputFile: 023-linestar-300.ans
+      - inputFile: 024-linestar-500.in
+        outputFile: 024-linestar-500.ans
+      - inputFile: 025-linestar-900.in
+        outputFile: 025-linestar-900.ans
+      - inputFile: 026-linestar-997.in
+        outputFile: 026-linestar-997.ans
+      - inputFile: 027-linestar-998.in
+        outputFile: 027-linestar-998.ans
+      - inputFile: 028-linestar-exp.in
+        outputFile: 028-linestar-exp.ans
+      - inputFile: 029-broom-balanced.in
+        outputFile: 029-broom-balanced.ans
+      - inputFile: 030-broom-long.in
+        outputFile: 030-broom-long.ans
+      - inputFile: 031-broom-short.in
+        outputFile: 031-broom-short.ans
+      - inputFile: 032-broom-short-alt-odd.in
+        outputFile: 032-broom-short-alt-odd.ans
+      - inputFile: 033-broom-short-alt-even.in
+        outputFile: 033-broom-short-alt-even.ans
+      - inputFile: 034-broom-long-2.in
+        outputFile: 034-broom-long-2.ans
+      - inputFile: 035-broom-long-3.in
+        outputFile: 035-broom-long-3.ans
+      - inputFile: 036-linestar-lineplus1-2.in
+        outputFile: 036-linestar-lineplus1-2.ans
+      - inputFile: 037-linestar-lineplus1-3.in
+        outputFile: 037-linestar-lineplus1-3.ans
+      - inputFile: 038-linestar-lineplus1-4.in
+        outputFile: 038-linestar-lineplus1-4.ans
+      - inputFile: 039-linestar-lineplus1-5.in
+        outputFile: 039-linestar-lineplus1-5.ans
+      - inputFile: 040-linestar-lineplus1-6.in
+        outputFile: 040-linestar-lineplus1-6.ans
+      - inputFile: 041-linestar-lineplus1-7.in
+        outputFile: 041-linestar-lineplus1-7.ans
+      - inputFile: 042-linestar-lineplus1-8.in
+        outputFile: 042-linestar-lineplus1-8.ans
+      - inputFile: 043-linestar-3-2.in
+        outputFile: 043-linestar-3-2.ans
+      - inputFile: 044-linestar-3-3.in
+        outputFile: 044-linestar-3-3.ans
+      - inputFile: 045-linestar-3-4.in
+        outputFile: 045-linestar-3-4.ans
+      - inputFile: 046-shallow.in
+        outputFile: 046-shallow.ans
+      - inputFile: 047-shallower.in
+        outputFile: 047-shallower.ans
+      - inputFile: 048-random-maxdep1.in
+        outputFile: 048-random-maxdep1.ans
+      - inputFile: 049-random-maxdep2.in
+        outputFile: 049-random-maxdep2.ans
+      - inputFile: 050-deep-maxdep.in
+        outputFile: 050-deep-maxdep.ans
+      - inputFile: 051-doublestar.in
+        outputFile: 051-doublestar.ans
+      - inputFile: 052-random.in
+        outputFile: 052-random.ans
+      - inputFile: 053-binary.in
+        outputFile: 053-binary.ans
+      - inputFile: 054-caterpillar.in
+        outputFile: 054-caterpillar.ans
+      - inputFile: 055-caterpillar-random.in
+        outputFile: 055-caterpillar-random.ans
+      - inputFile: 056-dumbbell-2.in
+        outputFile: 056-dumbbell-2.ans
+      - inputFile: 057-deep.in
+        outputFile: 057-deep.ans
+      - inputFile: 058-deeper.in
+        outputFile: 058-deeper.ans
+      - inputFile: 059-lineplus2.in
+        outputFile: 059-lineplus2.ans
+      - inputFile: 060-pruefer.in
+        outputFile: 060-pruefer.ans
+      - inputFile: 061-stretched-rand6.in
+        outputFile: 061-stretched-rand6.ans
+      - inputFile: 062-stretched-rand10.in
+        outputFile: 062-stretched-rand10.ans

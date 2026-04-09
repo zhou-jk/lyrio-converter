@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+import os
+import re
+import argparse
+import yaml
+import sys
+from collections import defaultdict
+
+# --- Configuration ---
+# Checker configuration remains
+CHECKER_CONFIG = {
+    'type': 'lines',
+    'caseSensitive': False
+}
+
+# --- Helper Functions ---
+def natural_sort_key(s):
+    """Helper for sorting filenames naturally (e.g., pio1a, pio1b, pio10a)."""
+    # Split string into parts containing digits and non-digits
+    return [int(text) if text.isdigit() else text.lower()
+            for text in re.split(r'(\d+)', s)] # Split on digits
+
+# --- Main Logic ---
+def generate_config(directory):
+    """
+    Generates the simplified YAML configuration based on files in the given directory,
+    handling arbitrary subtask numbers correctly.
+    """
+    # {subtask_id: [(input_file, output_file), ...]}
+    # Using 0 for the first subtask (pio0* / *ocen.in)
+    subtask_files = defaultdict(list)
+
+    try:
+        all_files = os.listdir(directory)
+    except FileNotFoundError:
+        print(f"Error: Directory not found: {directory}", file=sys.stderr)
+        exit(1)
+    except Exception as e:
+        print(f"Error accessing directory {directory}: {e}", file=sys.stderr)
+        exit(1)
+
+    # --- Group files by subtask ---
+    processed_in_files = set() # Keep track to avoid double processing
+    for filename in all_files:
+        if not filename.endswith(".in") or filename in processed_in_files:
+            continue
+
+        base_name = filename[:-3] # Remove ".in"
+        output_filename = f"{base_name}.out"
+
+        # Check if the corresponding output file exists (optional but recommended)
+        # if output_filename not in all_files:
+        #     print(f"Warning: Input file {filename} found, but missing output file {output_filename}. Skipping.", file=sys.stderr)
+        #     continue
+
+        # Rule for the first subtask (Subtask ID 0)
+        if filename.startswith('pio0') or filename.endswith('ocen.in'):
+            subtask_files[0].append((filename, output_filename))
+            processed_in_files.add(filename)
+            continue # Go to the next file
+
+        # Rule for subsequent subtasks (pio1a.in, pio10k.in, pio25z.in etc.)
+        # Match 'pio' followed by one or more digits, then one or more letters, ending with '.in'
+        match = re.match(r'pio(\d+)([a-z]+)\.in$', filename, re.IGNORECASE) # Use re.IGNORECASE for robustness if needed
+        if match:
+            subtask_id = int(match.group(1)) # Extract the digits as the subtask ID
+            # Ensure subtask ID is not 0, as 0 is handled separately
+            if subtask_id == 0:
+                 print(f"Warning: File {filename} matches general pattern but starts with 'pio0'. Should be handled by the specific Subtask 0 rule. Skipping here.", file=sys.stderr)
+            else:
+                subtask_files[subtask_id].append((filename, output_filename))
+                processed_in_files.add(filename)
+            continue # Go to the next file
+
+        # Optional: Add warning for unmatched .in files if needed
+        # print(f"Warning: File {filename} did not match expected patterns. Skipping.", file=sys.stderr)
+
+
+    # --- Build the YAML structure ---
+    config = {
+        # No global timeLimit or memoryLimit
+        'checker': CHECKER_CONFIG,
+        'subtasks': []
+    }
+
+    # Process subtasks in numerical order (0, 1, 2, ..., 10, 11, ...)
+    for subtask_id in sorted(subtask_files.keys()):
+        if not subtask_files[subtask_id]:
+            continue # Should not happen with defaultdict, but safe check
+
+        subtask_data = {
+            'scoringType': 'GroupMin',
+            # No points or subtask-specific timeLimit
+        }
+
+        # Sort testcases naturally within the subtask (handles pio10a before pio2a correctly if needed, but primarily sorts letters like pio10a, pio10b)
+        sorted_testcases = sorted(subtask_files[subtask_id], key=lambda pair: natural_sort_key(pair[0]))
+
+        testcase_list = []
+        for input_file, output_file in sorted_testcases:
+            tc_data = {
+                'inputFile': input_file,
+                'outputFile': output_file
+                # No testcase-specific timeLimit
+            }
+            testcase_list.append(tc_data)
+
+        subtask_data['testcases'] = testcase_list
+        config['subtasks'].append(subtask_data)
+
+    # --- Output YAML ---
+    # Use sort_keys=False to maintain the order specified in the script
+    # Use default_flow_style=False for standard block YAML format
+    yaml.dump(config, sys.stdout, sort_keys=False, default_flow_style=False, indent=2)
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Generate flexible, simplified YAML configuration for competitive programming problems based on input/output files in a directory.")
+    parser.add_argument("directory", help="Path to the directory containing the .in and .out files.")
+    args = parser.parse_args()
+
+    # Ensure PyYAML is installed
+    try:
+        import yaml
+    except ImportError:
+        print("Error: PyYAML library is not installed. Please install it using 'pip install pyyaml'", file=sys.stderr)
+        exit(1)
+
+    generate_config(args.directory)
