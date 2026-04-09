@@ -11,6 +11,11 @@ import sys
 from pathlib import Path
 
 
+def extract_filename(path_value):
+    """Extract file name from a path that may use '/' or '\\'."""
+    return path_value.replace('\\', '/').rsplit('/', 1)[-1]
+
+
 def convert_scoring_mode(scoring_mode):
     """Convert JSON scoring mode to YAML scoring type."""
     mapping = {
@@ -60,17 +65,9 @@ def convert_tests_to_testcases(tests, group_index):
         # Extract test number from input location
         # Format: tests/X-Y.in -> use Y as test number
         input_location = test.get('InputLocation', '')
-        input_file = ''
-        if '/' in input_location:
-            input_file = input_location.split('/')[-1]
-        else:
-            input_file = input_location
+        input_file = extract_filename(input_location)
         output_location = test.get('AnswerLocation', '')
-        output_file = ''
-        if '/' in output_location:
-            output_file = output_location.split('/')[-1]
-        else:
-            output_file = output_location
+        output_file = extract_filename(output_location)
         
         testcase = {
             'inputFile': input_file,

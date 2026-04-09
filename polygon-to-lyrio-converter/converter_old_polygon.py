@@ -78,7 +78,7 @@ def convert_xml_to_yaml(xml_file, output_file=None):
     yaml_str = '\n'.join(output_lines)
     
     if output_file:
-        with open(output_file, 'w') as f:
+        with open(output_file, 'w', encoding='utf-8') as f:
             f.write(yaml_str)
     else:
         print(yaml_str)

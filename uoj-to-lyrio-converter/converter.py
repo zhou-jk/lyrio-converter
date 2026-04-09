@@ -26,7 +26,7 @@ yaml_file = os.path.join(conf_dir, yaml_base)
 
 # 读取 conf 文件
 data = {}
-with open(conf_file, 'r') as f:
+with open(conf_file, 'r', encoding='utf-8') as f:
     for line in f:
         line = line.strip()
         if not line or line.startswith('#'):
@@ -145,7 +145,7 @@ yaml_dict = {
 }
 
 # 写入 YAML 文件
-with open(yaml_file, 'w') as f:
+with open(yaml_file, 'w', encoding='utf-8') as f:
     yaml.dump(yaml_dict, f, default_flow_style=False, sort_keys=False)
 
 print(f"已转换 {conf_file} 到 {yaml_file}")

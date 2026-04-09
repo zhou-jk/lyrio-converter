@@ -3,7 +3,7 @@ import yaml
 
 # 读取 JSON 文件
 def read_json_file(file_path):
-    with open(file_path, 'r') as file:
+    with open(file_path, 'r', encoding='utf-8') as file:
         return json.load(file)
 
 # 生成 YAML 格式的配置文件内容
@@ -27,5 +27,5 @@ yaml_content = generate_yaml_content(data)
 print(yaml_content)
 
 # 将 YAML 数据写入文件
-with open('config.yaml', 'w') as file:
+with open('config.yaml', 'w', encoding='utf-8') as file:
     file.write(yaml_content)

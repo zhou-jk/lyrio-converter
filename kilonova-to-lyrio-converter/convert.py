@@ -38,7 +38,7 @@ def convert_to_yaml(config):
 def read_properties_file(file_path):
     config = {}
     try:
-        with open(file_path, 'r') as file:
+        with open(file_path, 'r', encoding='utf-8') as file:
             for line in file:
                 line = line.strip()
                 if line and not line.startswith('#'):
@@ -59,7 +59,7 @@ def read_properties_file(file_path):
 
 def write_yaml_file(yaml_content, file_path):
     try:
-        with open(file_path, 'w') as file:
+        with open(file_path, 'w', encoding='utf-8') as file:
             file.write(yaml_content)
         print(f"YAML content has been written to '{file_path}' successfully.")
     except Exception as e:
